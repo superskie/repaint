@@ -1,0 +1,17 @@
+{
+ "model": "google/gemini-4-neon",
+ "target": "holdingsCard",
+ "change": "Make this a ranked list",
+ "i": 0,
+ "brief": "plain",
+ "ok": true,
+ "text": "holdingsCard = Card([holdingsHeader, holdingsStack])\nholdingsStack = Stack([holdingsList])\nholdingsList = ListBlock(@Each(rankedHoldings, \"row\", ListItem(row.asset + \" — \" + row.valueLabel, row.chain + \" · \" + row.amount)), \"number\")\nrankedHoldings = @Sort(data.rows, \"value\", \"desc\")",
+ "finish": "stop",
+ "cost": 0.02130855,
+ "secs": 10.446,
+ "guardOk": true,
+ "clobbers": [],
+ "unchanged": [],
+ "rawOutsideChanged": [],
+ "violations": []
+}

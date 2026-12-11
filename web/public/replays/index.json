@@ -1,0 +1,162 @@
+[
+ {
+  "file": "kpis-turn-this-into-compact-cards-s5004.json",
+  "target": "kpis",
+  "change": "Turn this into compact cards",
+  "sourceHash": "bd41431a",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "date": "2026-12-11",
+  "passed": 0,
+  "n": 4
+ },
+ {
+  "file": "kpis-turn-this-into-compact-cards-s5003.json",
+  "target": "kpis",
+  "change": "Turn this into compact cards",
+  "sourceHash": "bd41431a",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "date": "2026-12-11",
+  "passed": 0,
+  "n": 4
+ },
+ {
+  "file": "kpis-turn-this-into-compact-cards-s5002.json",
+  "target": "kpis",
+  "change": "Turn this into compact cards",
+  "sourceHash": "bd41431a",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "date": "2026-12-11",
+  "passed": 0,
+  "n": 4
+ },
+ {
+  "file": "holdingsTable-make-this-a-bar-chart-s3004-ref.json",
+  "target": "holdingsTable",
+  "change": "Make this a bar chart",
+  "sourceHash": "bd41431a",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "date": "2026-12-11",
+  "passed": 4,
+  "n": 4
+ },
+ {
+  "file": "holdingsTable-make-this-a-bar-chart-s3003-ref.json",
+  "target": "holdingsTable",
+  "change": "Make this a bar chart",
+  "sourceHash": "bd41431a",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "date": "2026-12-11",
+  "passed": 4,
+  "n": 4
+ },
+ {
+  "file": "holdingsTable-make-this-a-bar-chart-s3002-ref.json",
+  "target": "holdingsTable",
+  "change": "Make this a bar chart",
+  "sourceHash": "bd41431a",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "date": "2026-12-11",
+  "passed": 4,
+  "n": 4
+ },
+ {
+  "file": "holdingsTable-make-this-a-donut-chart-s2004-ref.json",
+  "target": "holdingsTable",
+  "change": "Make this a donut chart",
+  "sourceHash": "bd41431a",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "date": "2026-12-11",
+  "passed": 3,
+  "n": 4
+ },
+ {
+  "file": "holdingsTable-make-this-a-donut-chart-s2003-ref.json",
+  "target": "holdingsTable",
+  "change": "Make this a donut chart",
+  "sourceHash": "bd41431a",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "date": "2026-12-11",
+  "passed": 4,
+  "n": 4
+ },
+ {
+  "file": "holdingsTable-make-this-a-donut-chart-s2002-ref.json",
+  "target": "holdingsTable",
+  "change": "Make this a donut chart",
+  "sourceHash": "bd41431a",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "date": "2026-12-11",
+  "passed": 3,
+  "n": 4
+ },
+ {
+  "file": "holdingsTable-add-a-short-summary-line-s77.json",
+  "target": "holdingsTable",
+  "change": "Add a short summary line",
+  "sourceHash": "bd41431a",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "date": "2026-12-11",
+  "passed": 3,
+  "n": 4
+ },
+ {
+  "file": "holdingsCard-make-this-a-ranked-list-s4004.json",
+  "target": "holdingsCard",
+  "change": "Make this a ranked list",
+  "sourceHash": "bd41431a",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "date": "2026-12-11",
+  "passed": 1,
+  "n": 4
+ },
+ {
+  "file": "holdingsCard-make-this-a-ranked-list-s4003.json",
+  "target": "holdingsCard",
+  "change": "Make this a ranked list",
+  "sourceHash": "bd41431a",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "date": "2026-12-11",
+  "passed": 0,
+  "n": 4
+ },
+ {
+  "file": "holdingsCard-make-this-a-ranked-list-s4002.json",
+  "target": "holdingsCard",
+  "change": "Make this a ranked list",
+  "sourceHash": "bd41431a",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "date": "2026-12-11",
+  "passed": 1,
+  "n": 4
+ },
+ {
+  "file": "flowsChart-make-this-a-bar-chart-s1004-ref.json",
+  "target": "flowsChart",
+  "change": "Make this a bar chart",
+  "sourceHash": "bd41431a",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "date": "2026-12-11",
+  "passed": 4,
+  "n": 4
+ },
+ {
+  "file": "flowsChart-make-this-a-bar-chart-s1003-ref.json",
+  "target": "flowsChart",
+  "change": "Make this a bar chart",
+  "sourceHash": "bd41431a",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "date": "2026-12-11",
+  "passed": 4,
+  "n": 4
+ },
+ {
+  "file": "flowsChart-make-this-a-bar-chart-s1002-ref.json",
+  "target": "flowsChart",
+  "change": "Make this a bar chart",
+  "sourceHash": "bd41431a",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "date": "2026-12-11",
+  "passed": 4,
+  "n": 4
+ }
+]

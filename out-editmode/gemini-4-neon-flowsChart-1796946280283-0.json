@@ -1,0 +1,17 @@
+{
+ "model": "google/gemini-4-neon",
+ "target": "flowsChart",
+ "change": "Make this a bar chart",
+ "i": 0,
+ "brief": "plain",
+ "ok": true,
+ "text": "flowsChart = BarChart(flow.week, [Series(\"Net flow\", flow.net)], \"grouped\")",
+ "finish": "stop",
+ "cost": 0.0187758,
+ "secs": 3.537,
+ "guardOk": true,
+ "clobbers": [],
+ "unchanged": [],
+ "rawOutsideChanged": [],
+ "violations": []
+}

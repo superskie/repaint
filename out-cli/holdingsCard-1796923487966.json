@@ -1,0 +1,72 @@
+{
+ "target": "holdingsCard",
+ "change": "Make this a ranked list",
+ "secs": 20.25,
+ "results": [
+  {
+   "seed": 0,
+   "region": "holdingsCard = Card([holdingsHeader, holdingsList])\nholdingsHeader = InlineHeader(\"Top Holdings\", \"Ranked by USD value\")\nsortedHoldings = @Sort(data.rows, \"value\", \"desc\")\nholdingsList = @Each(sortedHoldings, \"h\", ListItem(h.asset, h.chain, null, \"View\"))\nflowsChart = LineChart(flows.week, [Series(\"Net Flows\", flows.net)])\n",
+   "source": "root = Stack([header, kpis, holdingsCard, flowsCard])\nheader = InlineHeader(\"Treasury\", \"Live positions across four chains\")\nkpis = SnippetCardBlock([kpiTotal, kpiAssets])\nkpiTotal = SnippetCardItem(\"total\", IconText(Icon(\"wallet\", \"finance\"), \"neutral\", \"m\", \"Total value\", \"All chains\", false, \"horizontal\"), BoldText(\"number\", data.totalLabel))\nkpiAssets = SnippetCardItem(\"assets\", IconText(Icon(\"layers\", \"finance\"), \"neutral\", \"m\", \"Assets\", \"Tracked\", false, \"horizontal\"), BoldText(\"number\", data.assetCount))\nholdingsCard = Card([holdingsHeader, holdingsList])\nholdingsHeader = InlineHeader(\"Top Holdings\", \"Ranked by USD value\")\nsortedHoldings = @Sort(data.rows, \"value\", \"desc\")\nholdingsList = @Each(sortedHoldings, \"h\", ListItem(h.asset, h.chain, null, \"View\"))\nflowsChart = LineChart(flows.week, [Series(\"Net Flows\", flows.net)])\nflowsCard = Card([flowsHeader, flowsChart])\nflowsHeader = CardHeader(\"Net flows\", \"Last six weeks, USD\")\nflowsChart = LineChart(flow.week, [Series(\"Net flow\", flow.net)], \"natural\")\ndata = Query(\"get_treasury\", {}, {rows: [], totalLabel: \"$0\", assetCount: \"0\"})\nflow = Query(\"get_flows\", {}, {week: [], net: []})\n",
+   "kept": 411,
+   "pinned": 411,
+   "ok": true,
+   "errors": [],
+   "invented": [],
+   "bound": [
+    "data"
+   ]
+  },
+  {
+   "seed": 1,
+   "region": "data = Query(\"get_treasury\", {}, {\"rows\": [], \"totalLabel\": \"$0.00\", \"assetCount\": \"0\"})\nholdingsCard = Card([holdingsHeader, holdingsList])\nholdingsHeader = InlineHeader(\"Top Holdings\", \"Ranked by USD value\")\nholdingsList = ListBlock(@Each(data.rows, \"item\", ListItem(item.asset, item.chain, null, \"View\", null)), \"default\")\n",
+   "source": "root = Stack([header, kpis, holdingsCard, flowsCard])\nheader = InlineHeader(\"Treasury\", \"Live positions across four chains\")\nkpis = SnippetCardBlock([kpiTotal, kpiAssets])\nkpiTotal = SnippetCardItem(\"total\", IconText(Icon(\"wallet\", \"finance\"), \"neutral\", \"m\", \"Total value\", \"All chains\", false, \"horizontal\"), BoldText(\"number\", data.totalLabel))\nkpiAssets = SnippetCardItem(\"assets\", IconText(Icon(\"layers\", \"finance\"), \"neutral\", \"m\", \"Assets\", \"Tracked\", false, \"horizontal\"), BoldText(\"number\", data.assetCount))\ndata = Query(\"get_treasury\", {}, {\"rows\": [], \"totalLabel\": \"$0.00\", \"assetCount\": \"0\"})\nholdingsCard = Card([holdingsHeader, holdingsList])\nholdingsHeader = InlineHeader(\"Top Holdings\", \"Ranked by USD value\")\nholdingsList = ListBlock(@Each(data.rows, \"item\", ListItem(item.asset, item.chain, null, \"View\", null)), \"default\")\nflowsCard = Card([flowsHeader, flowsChart])\nflowsHeader = CardHeader(\"Net flows\", \"Last six weeks, USD\")\nflowsChart = LineChart(flow.week, [Series(\"Net flow\", flow.net)], \"natural\")\ndata = Query(\"get_treasury\", {}, {rows: [], totalLabel: \"$0\", assetCount: \"0\"})\nflow = Query(\"get_flows\", {}, {week: [], net: []})\n",
+   "kept": 411,
+   "pinned": 411,
+   "ok": false,
+   "errors": [
+    "type-mismatch: field \"/variant\" expects one of [\"number\", \"image\"] but got \"default\""
+   ],
+   "invented": [
+    0
+   ],
+   "bound": [
+    "data"
+   ]
+  },
+  {
+   "seed": 2,
+   "region": "holdingsCard = Card([holdingsHeader, holdingsList])\nholdingsHeader = InlineHeader(\"Top Holdings\", \"Ranked by USD value\")\nholdingsList = ListBlock(@Each(data.rows, \"item\", ListItem(item.asset, item.chain, null, \"View\")))\nflowsChart = LineChart(flows.week, [flowsSeries], \"natural\", \"Week\", \"USD\")\nflowsSeries = Series(\"Net Flows\", flows.net)\n",
+   "source": "root = Stack([header, kpis, holdingsCard, flowsCard])\nheader = InlineHeader(\"Treasury\", \"Live positions across four chains\")\nkpis = SnippetCardBlock([kpiTotal, kpiAssets])\nkpiTotal = SnippetCardItem(\"total\", IconText(Icon(\"wallet\", \"finance\"), \"neutral\", \"m\", \"Total value\", \"All chains\", false, \"horizontal\"), BoldText(\"number\", data.totalLabel))\nkpiAssets = SnippetCardItem(\"assets\", IconText(Icon(\"layers\", \"finance\"), \"neutral\", \"m\", \"Assets\", \"Tracked\", false, \"horizontal\"), BoldText(\"number\", data.assetCount))\nholdingsCard = Card([holdingsHeader, holdingsList])\nholdingsHeader = InlineHeader(\"Top Holdings\", \"Ranked by USD value\")\nholdingsList = ListBlock(@Each(data.rows, \"item\", ListItem(item.asset, item.chain, null, \"View\")))\nflowsChart = LineChart(flows.week, [flowsSeries], \"natural\", \"Week\", \"USD\")\nflowsSeries = Series(\"Net Flows\", flows.net)\nflowsCard = Card([flowsHeader, flowsChart])\nflowsHeader = CardHeader(\"Net flows\", \"Last six weeks, USD\")\nflowsChart = LineChart(flow.week, [Series(\"Net flow\", flow.net)], \"natural\")\ndata = Query(\"get_treasury\", {}, {rows: [], totalLabel: \"$0\", assetCount: \"0\"})\nflow = Query(\"get_flows\", {}, {week: [], net: []})\n",
+   "kept": 411,
+   "pinned": 411,
+   "ok": false,
+   "errors": [
+    "orphan: flowsSeries"
+   ],
+   "invented": [],
+   "bound": [
+    "data"
+   ]
+  },
+  {
+   "seed": 3,
+   "region": "holdingsCard = Card([holdingsHeader, holdingsList])\nholdingsHeader = InlineHeader(\"Top Holdings\", \"Ranked by USD value\")\nholdingsList = ListBlock(@Each(data.rows, \"row\", holdingsItem))\nholdingsList.variant = 4\nholdingsItem = ListItem(row.asset, row.chain + \" (\" + Math.round(row.share * 100) + \")\", null, \"View Details\")\n",
+   "source": "root = Stack([header, kpis, holdingsCard, flowsCard])\nheader = InlineHeader(\"Treasury\", \"Live positions across four chains\")\nkpis = SnippetCardBlock([kpiTotal, kpiAssets])\nkpiTotal = SnippetCardItem(\"total\", IconText(Icon(\"wallet\", \"finance\"), \"neutral\", \"m\", \"Total value\", \"All chains\", false, \"horizontal\"), BoldText(\"number\", data.totalLabel))\nkpiAssets = SnippetCardItem(\"assets\", IconText(Icon(\"layers\", \"finance\"), \"neutral\", \"m\", \"Assets\", \"Tracked\", false, \"horizontal\"), BoldText(\"number\", data.assetCount))\nholdingsCard = Card([holdingsHeader, holdingsList])\nholdingsHeader = InlineHeader(\"Top Holdings\", \"Ranked by USD value\")\nholdingsList = ListBlock(@Each(data.rows, \"row\", holdingsItem))\nholdingsList.variant = 4\nholdingsItem = ListItem(row.asset, row.chain + \" (\" + Math.round(row.share * 100) + \")\", null, \"View Details\")\nflowsCard = Card([flowsHeader, flowsChart])\nflowsHeader = CardHeader(\"Net flows\", \"Last six weeks, USD\")\nflowsChart = LineChart(flow.week, [Series(\"Net flow\", flow.net)], \"natural\")\ndata = Query(\"get_treasury\", {}, {rows: [], totalLabel: \"$0\", assetCount: \"0\"})\nflow = Query(\"get_flows\", {}, {week: [], net: []})\n",
+   "kept": 411,
+   "pinned": 411,
+   "ok": false,
+   "errors": [
+    "undefined: row",
+    "undefined: row",
+    "undefined: Math",
+    "undefined: row"
+   ],
+   "invented": [
+    100
+   ],
+   "bound": [
+    "data"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "target": "kpis",
+ "change": "Turn this into compact cards",
+ "secs": 20.79,
+ "results": [
+  {
+   "seed": 0,
+   "region": "kpis = SnippetCardBlock([kpiTotal, kpiCount])\nkpiTotal = SnippetCardItem(\"total\", kpiTotalIcon, kpiTotalValue)\nkpiTotalIcon = IconText(Icon(\"circle-dollar-sign\", \"neutral\"), \"m\", \"Total Value\", \"USD equivalent\", false, \"horizontal\")\nkpiTotalValue = BoldText(\"number\", data.totalLabel)\nkpiCount = SnippetCardItem(\"count\", kpiCountIcon, @Count(data.assetCount))\nkpiCountValue = BoldText(\"number\", @Count(data.rows))\n",
+   "source": "root = Stack([header, kpis, holdingsCard, flowsCard])\nheader = InlineHeader(\"Treasury\", \"Live positions across four chains\")\nkpis = SnippetCardBlock([kpiTotal, kpiCount])\nkpiTotal = SnippetCardItem(\"total\", kpiTotalIcon, kpiTotalValue)\nkpiTotalIcon = IconText(Icon(\"circle-dollar-sign\", \"neutral\"), \"m\", \"Total Value\", \"USD equivalent\", false, \"horizontal\")\nkpiTotalValue = BoldText(\"number\", data.totalLabel)\nkpiCount = SnippetCardItem(\"count\", kpiCountIcon, @Count(data.assetCount))\nkpiCountValue = BoldText(\"number\", @Count(data.rows))\nholdingsCard = Card([holdingsHeader, holdingsTable])\nholdingsHeader = CardHeader(\"Holdings\", \"Spot and staked, by USD value\")\nholdingsTable = Table([Col(\"Asset\", data.rows.asset), Col(\"Chain\", data.rows.chain), Col(\"Amount\", data.rows.amount, \"number\"), Col(\"Value\", data.rows.valueLabel)])\nflowsCard = Card([flowsHeader, flowsChart])\nflowsHeader = CardHeader(\"Net flows\", \"Last six weeks, USD\")\nflowsChart = LineChart(flow.week, [Series(\"Net flow\", flow.net)], \"natural\")\ndata = Query(\"get_treasury\", {}, {rows: [], totalLabel: \"$0\", assetCount: \"0\"})\nflow = Query(\"get_flows\", {}, {week: [], net: []})\n",
+   "kept": 378,
+   "pinned": 378,
+   "ok": false,
+   "errors": [
+    "undefined: kpiCountIcon",
+    "orphan: kpiCountValue",
+    "type-mismatch: field \"/iconVariant\" expects one of [\"neutral\", \"info\", \"success\", \"warning\", \"d",
+    "type-mismatch: field \"/iconSize\" expects one of [\"xs\", \"s\", \"m\", \"l\", \"xl\", \"sm\", \"md\", \"lg\"] b",
+    "type-mismatch: field \"/subtitle\" expects string but got boolean",
+    "type-mismatch: field \"/bold\" expects boolean but got string",
+    "null-required: required field \"/lhs\" cannot be null — signature: SnippetCardItem(id: string, lh"
+   ],
+   "invented": [],
+   "bound": [
+    "data"
+   ]
+  },
+  {
+   "seed": 1,
+   "region": "kpis = SnippetCardBlock([kpiTotal, kpiCount])\nkpiTotal = SnippetCardItem(\"total\", kpiTotalIcon, kpiTotalValue)\nkpiTotalIcon = IconText(\"circle-dollar-sign\", \"finance\", \"Total Value\")\nkpiTotalValue = BoldText(\"number\", data.totalLabel)\nkpiCount = SnippetCardItem(\"count\", kpiCountIcon, kpiCountValue)\nkpiCountIcon = IconText(\"database\", \"assets\", \"Assets\")\nkpiCountValue = BoldText(\"number\", @Count(data.rows))\n",
+   "source": "root = Stack([header, kpis, holdingsCard, flowsCard])\nheader = InlineHeader(\"Treasury\", \"Live positions across four chains\")\nkpis = SnippetCardBlock([kpiTotal, kpiCount])\nkpiTotal = SnippetCardItem(\"total\", kpiTotalIcon, kpiTotalValue)\nkpiTotalIcon = IconText(\"circle-dollar-sign\", \"finance\", \"Total Value\")\nkpiTotalValue = BoldText(\"number\", data.totalLabel)\nkpiCount = SnippetCardItem(\"count\", kpiCountIcon, kpiCountValue)\nkpiCountIcon = IconText(\"database\", \"assets\", \"Assets\")\nkpiCountValue = BoldText(\"number\", @Count(data.rows))\nholdingsCard = Card([holdingsHeader, holdingsTable])\nholdingsHeader = CardHeader(\"Holdings\", \"Spot and staked, by USD value\")\nholdingsTable = Table([Col(\"Asset\", data.rows.asset), Col(\"Chain\", data.rows.chain), Col(\"Amount\", data.rows.amount, \"number\"), Col(\"Value\", data.rows.valueLabel)])\nflowsCard = Card([flowsHeader, flowsChart])\nflowsHeader = CardHeader(\"Net flows\", \"Last six weeks, USD\")\nflowsChart = LineChart(flow.week, [Series(\"Net flow\", flow.net)], \"natural\")\ndata = Query(\"get_treasury\", {}, {rows: [], totalLabel: \"$0\", assetCount: \"0\"})\nflow = Query(\"get_flows\", {}, {week: [], net: []})\n",
+   "kept": 378,
+   "pinned": 378,
+   "ok": false,
+   "errors": [
+    "type-mismatch: field \"/icon\" expects Icon but got string",
+    "type-mismatch: field \"/iconVariant\" expects one of [\"neutral\", \"info\", \"success\", \"warning\", \"d",
+    "type-mismatch: field \"/iconSize\" expects one of [\"xs\", \"s\", \"m\", \"l\", \"xl\", \"sm\", \"md\", \"lg\"] b",
+    "missing-required: missing required field \"/title\" — signature: IconText(icon*: Icon, iconVariant*:",
+    "null-required: required field \"/lhs\" cannot be null — signature: SnippetCardItem(id: string, lh",
+    "type-mismatch: field \"/icon\" expects Icon but got string",
+    "type-mismatch: field \"/iconVariant\" expects one of [\"neutral\", \"info\", \"success\", \"warning\", \"d",
+    "type-mismatch: field \"/iconSize\" expects one of [\"xs\", \"s\", \"m\", \"l\", \"xl\", \"sm\", \"md\", \"lg\"] b",
+    "missing-required: missing required field \"/title\" — signature: IconText(icon*: Icon, iconVariant*:",
+    "null-required: required field \"/lhs\" cannot be null — signature: SnippetCardItem(id: string, lh"
+   ],
+   "invented": [],
+   "bound": [
+    "data"
+   ]
+  },
+  {
+   "seed": 2,
+   "region": "kpis = SnippetCardBlock([kpiAssets, kpiValue])\nkpiAssets = SnippetCardItem(\"assets\", kpiIcon, kpiCount)\nkpiIcon = IconText(Icon(\"database\", \"finance\"), \"m\", \"Assets\", \"Active holdings\", false, \"horizontal\")\nkpiCount = BoldText(\"number\", data.assetCount)\nkpiValue = SnippetCardItem(\"value\", kpiIcon, kpiTotal)\nkpiIcon = IconText(Icon(\"dollar-sign\", \"finance\"), \"m\", \"Value\", \"USD value\", false, \"horizontal\")\n",
+   "source": "root = Stack([header, kpis, holdingsCard, flowsCard])\nheader = InlineHeader(\"Treasury\", \"Live positions across four chains\")\nkpis = SnippetCardBlock([kpiAssets, kpiValue])\nkpiAssets = SnippetCardItem(\"assets\", kpiIcon, kpiCount)\nkpiIcon = IconText(Icon(\"database\", \"finance\"), \"m\", \"Assets\", \"Active holdings\", false, \"horizontal\")\nkpiCount = BoldText(\"number\", data.assetCount)\nkpiValue = SnippetCardItem(\"value\", kpiIcon, kpiTotal)\nkpiIcon = IconText(Icon(\"dollar-sign\", \"finance\"), \"m\", \"Value\", \"USD value\", false, \"horizontal\")\nholdingsCard = Card([holdingsHeader, holdingsTable])\nholdingsHeader = CardHeader(\"Holdings\", \"Spot and staked, by USD value\")\nholdingsTable = Table([Col(\"Asset\", data.rows.asset), Col(\"Chain\", data.rows.chain), Col(\"Amount\", data.rows.amount, \"number\"), Col(\"Value\", data.rows.valueLabel)])\nflowsCard = Card([flowsHeader, flowsChart])\nflowsHeader = CardHeader(\"Net flows\", \"Last six weeks, USD\")\nflowsChart = LineChart(flow.week, [Series(\"Net flow\", flow.net)], \"natural\")\ndata = Query(\"get_treasury\", {}, {rows: [], totalLabel: \"$0\", assetCount: \"0\"})\nflow = Query(\"get_flows\", {}, {week: [], net: []})\n",
+   "kept": 378,
+   "pinned": 378,
+   "ok": false,
+   "errors": [
+    "undefined: kpiTotal",
+    "type-mismatch: field \"/iconVariant\" expects one of [\"neutral\", \"info\", \"success\", \"warning\", \"d",
+    "type-mismatch: field \"/iconSize\" expects one of [\"xs\", \"s\", \"m\", \"l\", \"xl\", \"sm\", \"md\", \"lg\"] b",
+    "type-mismatch: field \"/subtitle\" expects string but got boolean",
+    "type-mismatch: field \"/bold\" expects boolean but got string"
+   ],
+   "invented": [],
+   "bound": [
+    "data"
+   ]
+  },
+  {
+   "seed": 3,
+   "region": "kpis = SnippetCardBlock([kpiTotal, kpiCount, kpiGas])\nkpiTotal = SnippetCardItem(\"total\", IconText(Icon(\"circle-dollar-sign\", \"finance\"), \"m\", \"Total AUM\", null))\nkpiCount = SnippetCardItem(\"count\", IconText(Icon(\"layers\", \"finance\"), \"m\", \"Active Assets\", null))\nkpiCount.assetCount = @Count(data.rows)\nkpiGas = SnippetCardItem(\"gas\", IconText(Icon(\"zap\", \"finance\"), \"m\", \"Active Chains\", null))\n",
+   "source": "root = Stack([header, kpis, holdingsCard, flowsCard])\nheader = InlineHeader(\"Treasury\", \"Live positions across four chains\")\nkpis = SnippetCardBlock([kpiTotal, kpiCount, kpiGas])\nkpiTotal = SnippetCardItem(\"total\", IconText(Icon(\"circle-dollar-sign\", \"finance\"), \"m\", \"Total AUM\", null))\nkpiCount = SnippetCardItem(\"count\", IconText(Icon(\"layers\", \"finance\"), \"m\", \"Active Assets\", null))\nkpiCount.assetCount = @Count(data.rows)\nkpiGas = SnippetCardItem(\"gas\", IconText(Icon(\"zap\", \"finance\"), \"m\", \"Active Chains\", null))\nholdingsCard = Card([holdingsHeader, holdingsTable])\nholdingsHeader = CardHeader(\"Holdings\", \"Spot and staked, by USD value\")\nholdingsTable = Table([Col(\"Asset\", data.rows.asset), Col(\"Chain\", data.rows.chain), Col(\"Amount\", data.rows.amount, \"number\"), Col(\"Value\", data.rows.valueLabel)])\nflowsCard = Card([flowsHeader, flowsChart])\nflowsHeader = CardHeader(\"Net flows\", \"Last six weeks, USD\")\nflowsChart = LineChart(flow.week, [Series(\"Net flow\", flow.net)], \"natural\")\ndata = Query(\"get_treasury\", {}, {rows: [], totalLabel: \"$0\", assetCount: \"0\"})\nflow = Query(\"get_flows\", {}, {week: [], net: []})\n",
+   "kept": 378,
+   "pinned": 378,
+   "ok": false,
+   "errors": [
+    "type-mismatch: field \"/iconVariant\" expects one of [\"neutral\", \"info\", \"success\", \"warning\", \"d",
+    "type-mismatch: field \"/iconSize\" expects one of [\"xs\", \"s\", \"m\", \"l\", \"xl\", \"sm\", \"md\", \"lg\"] b",
+    "null-required: required field \"/title\" cannot be null — signature: IconText(icon*: Icon, iconVa",
+    "null-required: required field \"/lhs\" cannot be null — signature: SnippetCardItem(id: string, lh",
+    "type-mismatch: field \"/iconVariant\" expects one of [\"neutral\", \"info\", \"success\", \"warning\", \"d",
+    "type-mismatch: field \"/iconSize\" expects one of [\"xs\", \"s\", \"m\", \"l\", \"xl\", \"sm\", \"md\", \"lg\"] b",
+    "null-required: required field \"/title\" cannot be null — signature: IconText(icon*: Icon, iconVa",
+    "null-required: required field \"/lhs\" cannot be null — signature: SnippetCardItem(id: string, lh",
+    "type-mismatch: field \"/iconVariant\" expects one of [\"neutral\", \"info\", \"success\", \"warning\", \"d",
+    "type-mismatch: field \"/iconSize\" expects one of [\"xs\", \"s\", \"m\", \"l\", \"xl\", \"sm\", \"md\", \"lg\"] b",
+    "null-required: required field \"/title\" cannot be null — signature: IconText(icon*: Icon, iconVa",
+    "null-required: required field \"/lhs\" cannot be null — signature: SnippetCardItem(id: string, lh"
+   ],
+   "invented": [],
+   "bound": []
+  }
+ ]
+}

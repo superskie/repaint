@@ -1,0 +1,17 @@
+{
+ "model": "google/gemini-4-neon",
+ "target": "kpis",
+ "change": "Turn this into compact cards",
+ "i": 3,
+ "brief": "plain",
+ "ok": true,
+ "text": "kpis = OverviewCardBlock([kpiTotal, kpiAssets], \"grid\")\nkpiTotal = OverviewCardItem(\"total\", IconText(Icon(\"wallet\", \"finance\"), \"neutral\", \"m\", \"Total value\", \"All chains\", false, \"horizontal\"), MetricIndicatorInline(data.totalLabel))\nkpiAssets = OverviewCardItem(\"assets\", IconText(Icon(\"layers\", \"finance\"), \"neutral\", \"m\", \"Assets\", \"Tracked\", false, \"horizontal\"), MetricIndicatorInline(data.assetCount))",
+ "finish": "stop",
+ "cost": 0.02021355,
+ "secs": 11.493,
+ "guardOk": true,
+ "clobbers": [],
+ "unchanged": [],
+ "rawOutsideChanged": [],
+ "violations": []
+}

@@ -1,0 +1,17 @@
+root = Card([header, summary, holdings, actions])
+header = CardHeader("Crypto Portfolio", "Live Trading Dashboard")
+summary = Card([totalValue, changeTag], "sunk")
+totalValue = TextContent("$142,850.00", "large-heavy")
+changeTag = Tag("+12.4% (24h)", null, null, "success")
+holdings = Card([holdingsHeading, chart])
+holdingsHeading = Heading("Top Holdings", "h3")
+chart = HorizontalBarChart(holdings, series, "grouped", "Asset", "Value ($)")
+holdings = ["BTC", "ETH", "SOL"]
+series = [btcSeries, ethSeries, solSeries]
+holdings = [btcSeries, ethSeries, solSeries]
+btcSeries = Series("BTC", [84000])
+ethSeries = Series("ETH", [42000])
+solSeries = Series("SOL", [16850])
+actions = Buttons([depositBtn, withdrawBtn])
+depositBtn = Button("Deposit", null, "primary")
+withdrawBtn = Button("Withdraw", null, "secondary")

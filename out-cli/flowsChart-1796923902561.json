@@ -1,0 +1,63 @@
+{
+ "target": "flowsChart",
+ "change": "Make this a bar chart",
+ "secs": 5.45,
+ "results": [
+  {
+   "seed": 0,
+   "region": "flowsChart = BarChart(flow.week, [flowSeries], \"grouped\", \"Week\", \"Net Flows (USD)\")\nflowSeries = Series(\"Net Flows\", flow.net)\n",
+   "source": "root = Stack([header, kpis, holdingsCard, flowsCard])\nheader = InlineHeader(\"Treasury\", \"Live positions across four chains\")\nkpis = SnippetCardBlock([kpiTotal, kpiAssets])\nkpiTotal = SnippetCardItem(\"total\", IconText(Icon(\"wallet\", \"finance\"), \"neutral\", \"m\", \"Total value\", \"All chains\", false, \"horizontal\"), BoldText(\"number\", data.totalLabel))\nkpiAssets = SnippetCardItem(\"assets\", IconText(Icon(\"layers\", \"finance\"), \"neutral\", \"m\", \"Assets\", \"Tracked\", false, \"horizontal\"), BoldText(\"number\", data.assetCount))\nholdingsCard = Card([holdingsHeader, holdingsTable])\nholdingsHeader = CardHeader(\"Holdings\", \"Spot and staked, by USD value\")\nholdingsTable = Table([Col(\"Asset\", data.rows.asset), Col(\"Chain\", data.rows.chain), Col(\"Amount\", data.rows.amount, \"number\"), Col(\"Value\", data.rows.valueLabel)])\nflowsCard = Card([flowsHeader, flowsChart])\nflowsHeader = CardHeader(\"Net flows\", \"Last six weeks, USD\")\nflowsChart = BarChart(flow.week, [flowSeries], \"grouped\", \"Week\", \"Net Flows (USD)\")\nflowSeries = Series(\"Net Flows\", flow.net)\ndata = Query(\"get_treasury\", {}, {rows: [], totalLabel: \"$0\", assetCount: \"0\"})\nflow = Query(\"get_flows\", {}, {week: [], net: []})\n",
+   "kept": 472,
+   "pinned": 472,
+   "ok": true,
+   "errors": [],
+   "invented": [],
+   "bound": [
+    "flow"
+   ]
+  },
+  {
+   "seed": 1,
+   "region": "flowsChart = BarChart(flow.week, [Series(\"Net In/Out\", flow.net)], \"grouped\", \"Week\", \"Net Flows (USD)\", 200)\n",
+   "source": "root = Stack([header, kpis, holdingsCard, flowsCard])\nheader = InlineHeader(\"Treasury\", \"Live positions across four chains\")\nkpis = SnippetCardBlock([kpiTotal, kpiAssets])\nkpiTotal = SnippetCardItem(\"total\", IconText(Icon(\"wallet\", \"finance\"), \"neutral\", \"m\", \"Total value\", \"All chains\", false, \"horizontal\"), BoldText(\"number\", data.totalLabel))\nkpiAssets = SnippetCardItem(\"assets\", IconText(Icon(\"layers\", \"finance\"), \"neutral\", \"m\", \"Assets\", \"Tracked\", false, \"horizontal\"), BoldText(\"number\", data.assetCount))\nholdingsCard = Card([holdingsHeader, holdingsTable])\nholdingsHeader = CardHeader(\"Holdings\", \"Spot and staked, by USD value\")\nholdingsTable = Table([Col(\"Asset\", data.rows.asset), Col(\"Chain\", data.rows.chain), Col(\"Amount\", data.rows.amount, \"number\"), Col(\"Value\", data.rows.valueLabel)])\nflowsCard = Card([flowsHeader, flowsChart])\nflowsHeader = CardHeader(\"Net flows\", \"Last six weeks, USD\")\nflowsChart = BarChart(flow.week, [Series(\"Net In/Out\", flow.net)], \"grouped\", \"Week\", \"Net Flows (USD)\", 200)\ndata = Query(\"get_treasury\", {}, {rows: [], totalLabel: \"$0\", assetCount: \"0\"})\nflow = Query(\"get_flows\", {}, {week: [], net: []})\n",
+   "kept": 472,
+   "pinned": 472,
+   "ok": false,
+   "errors": [],
+   "invented": [
+    200
+   ],
+   "bound": [
+    "flow"
+   ]
+  },
+  {
+   "seed": 2,
+   "region": "flowsChart = BarChart(flow.week, [flowSeries], \"grouped\", \"Week\", \"Net Flows (USD)\")\nflowSeries = Series(\"Net Flows\", flow.net)\n",
+   "source": "root = Stack([header, kpis, holdingsCard, flowsCard])\nheader = InlineHeader(\"Treasury\", \"Live positions across four chains\")\nkpis = SnippetCardBlock([kpiTotal, kpiAssets])\nkpiTotal = SnippetCardItem(\"total\", IconText(Icon(\"wallet\", \"finance\"), \"neutral\", \"m\", \"Total value\", \"All chains\", false, \"horizontal\"), BoldText(\"number\", data.totalLabel))\nkpiAssets = SnippetCardItem(\"assets\", IconText(Icon(\"layers\", \"finance\"), \"neutral\", \"m\", \"Assets\", \"Tracked\", false, \"horizontal\"), BoldText(\"number\", data.assetCount))\nholdingsCard = Card([holdingsHeader, holdingsTable])\nholdingsHeader = CardHeader(\"Holdings\", \"Spot and staked, by USD value\")\nholdingsTable = Table([Col(\"Asset\", data.rows.asset), Col(\"Chain\", data.rows.chain), Col(\"Amount\", data.rows.amount, \"number\"), Col(\"Value\", data.rows.valueLabel)])\nflowsCard = Card([flowsHeader, flowsChart])\nflowsHeader = CardHeader(\"Net flows\", \"Last six weeks, USD\")\nflowsChart = BarChart(flow.week, [flowSeries], \"grouped\", \"Week\", \"Net Flows (USD)\")\nflowSeries = Series(\"Net Flows\", flow.net)\ndata = Query(\"get_treasury\", {}, {rows: [], totalLabel: \"$0\", assetCount: \"0\"})\nflow = Query(\"get_flows\", {}, {week: [], net: []})\n",
+   "kept": 472,
+   "pinned": 472,
+   "ok": true,
+   "errors": [],
+   "invented": [],
+   "bound": [
+    "flow"
+   ]
+  },
+  {
+   "seed": 3,
+   "region": "flowsChart = BarChart(flow.week, [Series(\"Net In/Out\", flow.net)], \"grouped\", \"Week\", \"Net Flows (USD)\", 200)\n",
+   "source": "root = Stack([header, kpis, holdingsCard, flowsCard])\nheader = InlineHeader(\"Treasury\", \"Live positions across four chains\")\nkpis = SnippetCardBlock([kpiTotal, kpiAssets])\nkpiTotal = SnippetCardItem(\"total\", IconText(Icon(\"wallet\", \"finance\"), \"neutral\", \"m\", \"Total value\", \"All chains\", false, \"horizontal\"), BoldText(\"number\", data.totalLabel))\nkpiAssets = SnippetCardItem(\"assets\", IconText(Icon(\"layers\", \"finance\"), \"neutral\", \"m\", \"Assets\", \"Tracked\", false, \"horizontal\"), BoldText(\"number\", data.assetCount))\nholdingsCard = Card([holdingsHeader, holdingsTable])\nholdingsHeader = CardHeader(\"Holdings\", \"Spot and staked, by USD value\")\nholdingsTable = Table([Col(\"Asset\", data.rows.asset), Col(\"Chain\", data.rows.chain), Col(\"Amount\", data.rows.amount, \"number\"), Col(\"Value\", data.rows.valueLabel)])\nflowsCard = Card([flowsHeader, flowsChart])\nflowsHeader = CardHeader(\"Net flows\", \"Last six weeks, USD\")\nflowsChart = BarChart(flow.week, [Series(\"Net In/Out\", flow.net)], \"grouped\", \"Week\", \"Net Flows (USD)\", 200)\ndata = Query(\"get_treasury\", {}, {rows: [], totalLabel: \"$0\", assetCount: \"0\"})\nflow = Query(\"get_flows\", {}, {week: [], net: []})\n",
+   "kept": 472,
+   "pinned": 472,
+   "ok": false,
+   "errors": [],
+   "invented": [
+    200
+   ],
+   "bound": [
+    "flow"
+   ]
+  }
+ ]
+}

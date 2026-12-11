@@ -1,0 +1,3 @@
+root = Card([header, content])
+header = CardHeader("Hello", "Welcome")
+content = TextContent("Welcome to the app")

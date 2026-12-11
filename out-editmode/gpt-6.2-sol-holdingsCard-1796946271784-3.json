@@ -1,0 +1,17 @@
+{
+ "model": "openai/gpt-6.2-sol",
+ "target": "holdingsCard",
+ "change": "Make this a ranked list",
+ "i": 3,
+ "brief": "plain",
+ "ok": true,
+ "text": "holdingsCard = Card([CardHeader(\"Holdings\", \"Ranked by USD value\"), ListBlock(@Each(@Sort(data.rows, \"value\", \"desc\"), \"holding\", ListItem(holding.asset, holding.chain + \" · \" + holding.amount + \" · \" + holding.valueLabel)), \"number\")])",
+ "finish": "stop",
+ "cost": 0.0019531,
+ "secs": 2.368,
+ "guardOk": true,
+ "clobbers": [],
+ "unchanged": [],
+ "rawOutsideChanged": [],
+ "violations": []
+}

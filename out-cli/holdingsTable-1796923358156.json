@@ -1,0 +1,61 @@
+{
+ "target": "holdingsTable",
+ "change": "Make this a bar chart",
+ "secs": 17.63,
+ "results": [
+  {
+   "seed": 0,
+   "region": "holdingsTable = BarChart(holdingsLabels, [holdingsSeries], \"grouped\", \"Asset\", \"Value (USD)\")\nholdingsLabels = [\"BTC\", \"ETH\", \"SOL\", \"USDC\", \"USDT\"]\nholdingsSeries = Series(\"Value (USD)\", data.rows.value)\n",
+   "source": "root = Stack([header, kpis, holdingsCard, flowsCard])\nheader = InlineHeader(\"Treasury\", \"Live positions across four chains\")\nkpis = SnippetCardBlock([kpiTotal, kpiAssets])\nkpiTotal = SnippetCardItem(\"total\", IconText(Icon(\"wallet\", \"finance\"), \"neutral\", \"m\", \"Total value\", \"All chains\", false, \"horizontal\"), BoldText(\"number\", data.totalLabel))\nkpiAssets = SnippetCardItem(\"assets\", IconText(Icon(\"layers\", \"finance\"), \"neutral\", \"m\", \"Assets\", \"Tracked\", false, \"horizontal\"), BoldText(\"number\", data.assetCount))\nholdingsCard = Card([holdingsHeader, holdingsTable])\nholdingsHeader = CardHeader(\"Holdings\", \"Spot and staked, by USD value\")\nholdingsTable = BarChart(holdingsLabels, [holdingsSeries], \"grouped\", \"Asset\", \"Value (USD)\")\nholdingsLabels = [\"BTC\", \"ETH\", \"SOL\", \"USDC\", \"USDT\"]\nholdingsSeries = Series(\"Value (USD)\", data.rows.value)\nflowsCard = Card([flowsHeader, flowsChart])\nflowsHeader = CardHeader(\"Net flows\", \"Last six weeks, USD\")\nflowsChart = LineChart(flow.week, [Series(\"Net flow\", flow.net)], \"natural\")\ndata = Query(\"get_treasury\", {}, {rows: [], totalLabel: \"$0\", assetCount: \"0\"})\nflow = Query(\"get_flows\", {}, {week: [], net: []})\n",
+   "kept": 445,
+   "pinned": 445,
+   "ok": true,
+   "errors": [],
+   "invented": [],
+   "bound": [
+    "data"
+   ]
+  },
+  {
+   "seed": 1,
+   "region": "holdingsTable = BarChart(labels, [series], \"grouped\", \"Chain\", \"USD Value\")\ndata = Query(\"get_treasury\", {}, {rows\":[],totalLabel\":\"\",\"assetCount\":\"\"})\nlabels = data.rows.asset\nseries = Series(\"USD Value\", data.rows.value)\n",
+   "source": "root = Stack([header, kpis, holdingsCard, flowsCard])\nheader = InlineHeader(\"Treasury\", \"Live positions across four chains\")\nkpis = SnippetCardBlock([kpiTotal, kpiAssets])\nkpiTotal = SnippetCardItem(\"total\", IconText(Icon(\"wallet\", \"finance\"), \"neutral\", \"m\", \"Total value\", \"All chains\", false, \"horizontal\"), BoldText(\"number\", data.totalLabel))\nkpiAssets = SnippetCardItem(\"assets\", IconText(Icon(\"layers\", \"finance\"), \"neutral\", \"m\", \"Assets\", \"Tracked\", false, \"horizontal\"), BoldText(\"number\", data.assetCount))\nholdingsCard = Card([holdingsHeader, holdingsTable])\nholdingsHeader = CardHeader(\"Holdings\", \"Spot and staked, by USD value\")\nholdingsTable = BarChart(labels, [series], \"grouped\", \"Chain\", \"USD Value\")\ndata = Query(\"get_treasury\", {}, {rows\":[],totalLabel\":\"\",\"assetCount\":\"\"})\nlabels = data.rows.asset\nseries = Series(\"USD Value\", data.rows.value)\nflowsCard = Card([flowsHeader, flowsChart])\nflowsHeader = CardHeader(\"Net flows\", \"Last six weeks, USD\")\nflowsChart = LineChart(flow.week, [Series(\"Net flow\", flow.net)], \"natural\")\ndata = Query(\"get_treasury\", {}, {rows: [], totalLabel: \"$0\", assetCount: \"0\"})\nflow = Query(\"get_flows\", {}, {week: [], net: []})\n",
+   "kept": 445,
+   "pinned": 445,
+   "ok": true,
+   "errors": [],
+   "invented": [],
+   "bound": [
+    "data"
+   ]
+  },
+  {
+   "seed": 2,
+   "region": "holdingsTable = BarChart(labels, [series], \"grouped\", \"Chain\", \"USD Value\")\ndata = Query(\"get_treasury\", {}, {\"rows\":[],\"totalLabel\":\"\",\"assetCount\":\"\"})\nlabels = data.rows.asset\nseries = Series(\"Value\", data.rows.value)\n",
+   "source": "root = Stack([header, kpis, holdingsCard, flowsCard])\nheader = InlineHeader(\"Treasury\", \"Live positions across four chains\")\nkpis = SnippetCardBlock([kpiTotal, kpiAssets])\nkpiTotal = SnippetCardItem(\"total\", IconText(Icon(\"wallet\", \"finance\"), \"neutral\", \"m\", \"Total value\", \"All chains\", false, \"horizontal\"), BoldText(\"number\", data.totalLabel))\nkpiAssets = SnippetCardItem(\"assets\", IconText(Icon(\"layers\", \"finance\"), \"neutral\", \"m\", \"Assets\", \"Tracked\", false, \"horizontal\"), BoldText(\"number\", data.assetCount))\nholdingsCard = Card([holdingsHeader, holdingsTable])\nholdingsHeader = CardHeader(\"Holdings\", \"Spot and staked, by USD value\")\nholdingsTable = BarChart(labels, [series], \"grouped\", \"Chain\", \"USD Value\")\ndata = Query(\"get_treasury\", {}, {\"rows\":[],\"totalLabel\":\"\",\"assetCount\":\"\"})\nlabels = data.rows.asset\nseries = Series(\"Value\", data.rows.value)\nflowsCard = Card([flowsHeader, flowsChart])\nflowsHeader = CardHeader(\"Net flows\", \"Last six weeks, USD\")\nflowsChart = LineChart(flow.week, [Series(\"Net flow\", flow.net)], \"natural\")\ndata = Query(\"get_treasury\", {}, {rows: [], totalLabel: \"$0\", assetCount: \"0\"})\nflow = Query(\"get_flows\", {}, {week: [], net: []})\n",
+   "kept": 445,
+   "pinned": 445,
+   "ok": true,
+   "errors": [],
+   "invented": [],
+   "bound": [
+    "data"
+   ]
+  },
+  {
+   "seed": 3,
+   "region": "holdingsTable = BarChart(labels, [series], \"grouped\", \"Asset\", \"USD Value\", 300)\nlabels = data.rows.asset || [\"BTC\", \"ETH\", \"SOL\", \"USDC\", \"DOT\"]\nseries = Series(\"USD Value\", data.rows.value)\n",
+   "source": "root = Stack([header, kpis, holdingsCard, flowsCard])\nheader = InlineHeader(\"Treasury\", \"Live positions across four chains\")\nkpis = SnippetCardBlock([kpiTotal, kpiAssets])\nkpiTotal = SnippetCardItem(\"total\", IconText(Icon(\"wallet\", \"finance\"), \"neutral\", \"m\", \"Total value\", \"All chains\", false, \"horizontal\"), BoldText(\"number\", data.totalLabel))\nkpiAssets = SnippetCardItem(\"assets\", IconText(Icon(\"layers\", \"finance\"), \"neutral\", \"m\", \"Assets\", \"Tracked\", false, \"horizontal\"), BoldText(\"number\", data.assetCount))\nholdingsCard = Card([holdingsHeader, holdingsTable])\nholdingsHeader = CardHeader(\"Holdings\", \"Spot and staked, by USD value\")\nholdingsTable = BarChart(labels, [series], \"grouped\", \"Asset\", \"USD Value\", 300)\nlabels = data.rows.asset || [\"BTC\", \"ETH\", \"SOL\", \"USDC\", \"DOT\"]\nseries = Series(\"USD Value\", data.rows.value)\nflowsCard = Card([flowsHeader, flowsChart])\nflowsHeader = CardHeader(\"Net flows\", \"Last six weeks, USD\")\nflowsChart = LineChart(flow.week, [Series(\"Net flow\", flow.net)], \"natural\")\ndata = Query(\"get_treasury\", {}, {rows: [], totalLabel: \"$0\", assetCount: \"0\"})\nflow = Query(\"get_flows\", {}, {week: [], net: []})\n",
+   "kept": 445,
+   "pinned": 445,
+   "ok": false,
+   "errors": [],
+   "invented": [
+    300
+   ],
+   "bound": [
+    "data"
+   ]
+  }
+ ]
+}

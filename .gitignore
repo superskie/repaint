@@ -1,0 +1,11 @@
+.env
+.gpu
+node_modules/
+web/dist/
+__pycache__/
+CLAUDE.md
+ref/
+media/frames/
+out-editmode/dry/
+ref_generation_diffusion_gemma.py
+/onstart.sh

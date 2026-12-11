@@ -1,0 +1,16 @@
+{
+ "model": "openai/gpt-6.2-sol",
+ "target": "kpis",
+ "change": "Turn this into compact cards",
+ "i": 1,
+ "ok": true,
+ "text": "kpis = OverviewCardBlock([OverviewCardItem(\"total\", Text(\"text\", \"Total value\"), MetricIndicatorInline(data.totalLabel)), OverviewCardItem(\"assets\", Text(\"text\", \"Assets\"), MetricIndicatorInline(data.assetCount))], \"grid\", true)",
+ "finish": "stop",
+ "cost": 0.0028024,
+ "secs": 2.177,
+ "guardOk": true,
+ "clobbers": [],
+ "unchanged": [],
+ "rawOutsideChanged": [],
+ "violations": []
+}

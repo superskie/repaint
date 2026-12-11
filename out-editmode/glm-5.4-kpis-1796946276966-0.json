@@ -1,0 +1,17 @@
+{
+ "model": "z-ai/glm-5.4",
+ "target": "kpis",
+ "change": "Turn this into compact cards",
+ "i": 0,
+ "brief": "plain",
+ "ok": true,
+ "text": "kpis = OverviewCardBlock([kpiTotal, kpiAssets])\nkpiTotal = OverviewCardItem(\"total\", IconText(Icon(\"wallet\", \"finance\"), \"neutral\", \"m\", \"Total value\", \"All chains\", false, \"horizontal\"), MetricIndicatorInline(data.totalLabel))\nkpiAssets = OverviewCardItem(\"assets\", IconText(Icon(\"layers\", \"finance\"), \"neutral\", \"m\", \"Assets\", \"Tracked\", false, \"horizontal\"), MetricIndicatorInline(data.assetCount))",
+ "finish": "stop",
+ "cost": 0.003846,
+ "secs": 1.489,
+ "guardOk": true,
+ "clobbers": [],
+ "unchanged": [],
+ "rawOutsideChanged": [],
+ "violations": []
+}

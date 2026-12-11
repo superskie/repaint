@@ -1,0 +1,23 @@
+{"step": "loaded", "secs": 13.9, "gpu": "NVIDIA A100-SXM4-80GB"}
+{"step": "warmup", "secs": 5.63, "tokens": 256}
+{"step": "base", "secs": 5.4, "tokens": 256}
+{"step": "span", "lines": [5, 8], "tok_span": [88, 172], "region": "holdings = Table([asset, amount, value])\nasset = Col(\"Asset\", [\"BTC\", \"ETH\", \"SOL\"])\namount = Col(\"Amount\", [\"1.85\", \"14.2\", \"420\"])\nvalue = Col(\"Value\", [\"$118,000\", \"$12,000\", \"$12,850\"])"}
+{"step": "inpaint_slack0_s0", "secs": 4.2, "tokens": 256}
+{"step": "inpaint_slack0_s0_kept", "kept": 172, "pinned": 172}
+{"step": "inpaint_slack0_s1", "secs": 5.34, "tokens": 256}
+{"step": "inpaint_slack0_s1_kept", "kept": 172, "pinned": 172}
+{"step": "inpaint_slack0_s2", "secs": 5.16, "tokens": 256}
+{"step": "inpaint_slack0_s2_kept", "kept": 172, "pinned": 172}
+{"step": "inpaint_slack24_s0", "secs": 6.85, "tokens": 256}
+{"step": "inpaint_slack24_s0_kept", "kept": 148, "pinned": 172}
+{"step": "inpaint_slack24_s1", "secs": 5.37, "tokens": 256}
+{"step": "inpaint_slack24_s1_kept", "kept": 148, "pinned": 172}
+{"step": "inpaint_slack24_s2", "secs": 4.15, "tokens": 256}
+{"step": "inpaint_slack24_s2_kept", "kept": 148, "pinned": 172}
+{"step": "inpaint_slack48_s0", "secs": 8.86, "tokens": 512}
+{"step": "inpaint_slack48_s0_kept", "kept": 172, "pinned": 172}
+{"step": "inpaint_slack48_s1", "secs": 5.24, "tokens": 512}
+{"step": "inpaint_slack48_s1_kept", "kept": 172, "pinned": 172}
+{"step": "inpaint_slack48_s2", "secs": 4.37, "tokens": 512}
+{"step": "inpaint_slack48_s2_kept", "kept": 172, "pinned": 172}
+{"step": "done", "total_secs": 74.9}
