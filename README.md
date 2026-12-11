@@ -6,7 +6,7 @@ Repaint turns a click on a live OpenUI component into a choice of working replac
 
 Entry for Burn The Chat (OpenUI Buildathon), Wildcard track.
 
-- **Video:** one unedited take, live on OUI-1: [media/repaint-demo.mp4](media/repaint-demo.mp4)
+- **Video:** one unedited take, live on OUI-1, with voiceover: [youtu.be/iU9VEKj8pqI](https://youtu.be/iU9VEKj8pqI) (silent original: [media/repaint-demo.mp4](media/repaint-demo.mp4))
 - **Try it without a GPU:** [repaint-oui.pages.dev](https://repaint-oui.pages.dev) plays back real recorded OUI-1 runs, labelled as replays.
 
 ![Repaint: the holdings table repainted into a bar chart by OUI-1](media/repaint.gif)
@@ -101,7 +101,7 @@ Run from `web/`:
 
 ## About the video
 
-`media/repaint-demo.mp4` is one unedited take recorded by `tools/record_demo.mts` against the live app and a rented A100 running OUI-1. The script draws the caption strip, the take clock and the cursor; everything else is the app as it ran, including the real waits and the GPU utilization read from `nvidia-smi` in the header. The edits are the five benchmark edits' best and worst cases, chosen before recording.
+`media/repaint-demo.mp4` is one unedited take recorded by `tools/record_demo.mts` against the live app and an A100 80GB running OUI-1. The script draws the caption strip, the take clock and the cursor; everything else is the app as it ran, including the real waits and the GPU utilization read from `nvidia-smi` in the header. The edits are the five benchmark edits' best and worst cases, chosen before recording. The YouTube cut adds a voiceover (ElevenLabs), a quiet music bed and English subtitles over the same take; the picture is not cut or retimed.
 
 ## Limitations
 

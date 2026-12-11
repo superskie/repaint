@@ -1,0 +1,55 @@
+1
+00:00:00,100 --> 00:00:03,100
+Repaint is generative fill for UI.
+
+2
+00:00:03,100 --> 00:00:05,850
+Pick a component, and say what to change.
+
+3
+00:00:05,850 --> 00:00:07,625
+OUI-1, an open diffusion model, re-noises only that region.
+
+4
+00:00:07,754 --> 00:00:14,870
+Every token outside it stays pinned.
+
+5
+00:00:15,450 --> 00:00:17,913
+One batch gives four candidates.
+
+6
+00:00:18,052 --> 00:00:21,130
+Each one is checked before it can touch the screen.
+
+7
+00:00:21,750 --> 00:00:25,950
+The new chart reads live data. No model call.
+
+8
+00:00:25,950 --> 00:00:28,093
+Not every edit lands.
+
+9
+00:00:28,160 --> 00:00:31,720
+Compact KPI cards are this model's weak spot.
+
+10
+00:00:33,450 --> 00:00:36,760
+You can watch the region settle as it denoises.
+
+11
+00:00:42,350 --> 00:00:45,550
+Nothing passed, so nothing changes.
+
+12
+00:00:45,550 --> 00:00:49,750
+One more: the net flows line, as a bar chart.
+
+13
+00:00:53,150 --> 00:00:56,150
+Open weights, on one GPU.
+
+14
+00:00:56,150 --> 00:00:59,060
+Repaint. The code is on GitHub.
